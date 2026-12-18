@@ -35,7 +35,7 @@ export default async function ProjectsPage({ params }: PageProps) {
                 description={project.description}
                 technologies={project.technologies}
                 url={project.url}
-                imageUrl={project.imageUrl}
+                imageUrl={project.imageUrl ?? undefined}
                 status={project.status}
                 labels={{
                   inDevelopment: t.projects.inDevelopment,
