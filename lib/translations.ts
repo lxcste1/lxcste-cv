@@ -84,12 +84,13 @@ export const translations = {
           status: "active",
         },
         {
-          title: "Regalito",
+          title: "LANAcomments",
           description:
-            "Web application for organizing online Secret Santa exchanges, with Google and email OTP authentication, personalized invitations and reliable webhook processing.",
-          technologies: ["Next.js", "React", "TypeScript", "Supabase", "Resend", "Webhooks"],
-          url: "https://regalitoapp.com.ar/",
-          imageUrl: null,
+            "Widget de comentarios integrable para sitios web, con autenticación, moderación y gestión de conversaciones.",
+          technologies: ["React", "TypeScript", "Supabase", "Google Auth"],
+          url: "https://github.com/lxcste1/lanacomments",
+          imageUrl:
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797606095/portfolio/lanacomments_screenshot_jzsdyl.png",
           status: "active",
         },
         {
@@ -249,6 +250,26 @@ export const translations = {
           url: "https://origendelsur.com.ar/",
           imageUrl:
             "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605832/portfolio/origendelsur_screenshot_biakll.png",
+          status: "active",
+        },
+        {
+          title: "Regalito",
+          description:
+            "Web application for organizing online Secret Santa exchanges, with Google and email OTP authentication, personalized invitations and reliable webhook processing.",
+          technologies: ["Next.js", "React", "TypeScript", "Supabase", "Resend", "Webhooks"],
+          url: "https://regalitoapp.com.ar/",
+          imageUrl:
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797606108/portfolio/regalito_screenshot_emkaur.png",
+          status: "active",
+        },
+        {
+          title: "LANAcomments",
+          description:
+            "Embeddable comments widget for websites, featuring authentication, moderation and conversation management.",
+          technologies: ["React", "TypeScript", "Supabase", "Google Auth"],
+          url: "https://github.com/lxcste1/lanacomments",
+          imageUrl:
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797606095/portfolio/lanacomments_screenshot_jzsdyl.png",
           status: "active",
         },
         {
