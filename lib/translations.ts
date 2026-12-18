@@ -98,10 +98,10 @@ export const translations = {
           description:
             "Plataforma SaaS para la gestión y reserva de turnos, enfocada en simplificar la agenda de profesionales y emprendedores.",
           technologies: ["React", "Next.js", "TypeScript", "NestJS", "OAuth"],
-          url: null,
+          url: "https://slotify.ar",
           imageUrl:
             "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605569/portfolio/slotify_screenshot_lpvdqs.png",
-          status: "development",
+          status: "active",
         },
       ],
     },
@@ -279,10 +279,10 @@ export const translations = {
           description:
             "SaaS platform for appointment management and booking, focused on simplifying the schedule of professionals and entrepreneurs.",
           technologies: ["React", "Next.js", "TypeScript", "NestJS", "OAuth"],
-          url: null,
+          url: "https://slotify.ar",
           imageUrl:
             "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605569/portfolio/slotify_screenshot_lpvdqs.png",
-          status: "development",
+          status: "active",
         },
       ],
     },
