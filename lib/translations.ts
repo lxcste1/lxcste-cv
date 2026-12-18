@@ -54,7 +54,7 @@ export const translations = {
           ],
           url: "https://www.team-builder.com.ar/",
           imageUrl:
-            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1774652107/portfolio/team-builder_screenshot_uqn96j.png",
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605719/portfolio/team-builder_screenshot_uqn96j.png",
           status: "active",
         },
         {
@@ -70,7 +70,7 @@ export const translations = {
           ],
           url: "https://origendelsur.com.ar/",
           imageUrl:
-            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1774722164/portfolio/origendelsur_screenshot_biakll.png",
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605832/portfolio/origendelsur_screenshot_biakll.png",
           status: "active",
         },
         {
@@ -79,7 +79,8 @@ export const translations = {
             "Aplicación web para organizar intercambios digitales de amigo invisible, con autenticación de Google y OTP por email, invitaciones personalizadas y procesamiento confiable de webhooks.",
           technologies: ["Next.js", "React", "TypeScript", "Supabase", "Resend", "Webhooks"],
           url: "https://regalitoapp.com.ar/",
-          imageUrl: null,
+          imageUrl:
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797606108/portfolio/regalito_screenshot_emkaur.png",
           status: "active",
         },
         {
@@ -98,7 +99,7 @@ export const translations = {
           technologies: ["React", "Next.js", "TypeScript", "NestJS", "OAuth"],
           url: null,
           imageUrl:
-            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1774722343/portfolio/slotify_screenshot_lpvdqs.png",
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605569/portfolio/slotify_screenshot_lpvdqs.png",
           status: "development",
         },
       ],
@@ -231,7 +232,7 @@ export const translations = {
           ],
           url: "https://www.team-builder.com.ar/",
           imageUrl:
-            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1774652107/portfolio/team-builder_screenshot_uqn96j.png",
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605719/portfolio/team-builder_screenshot_uqn96j.png",
           status: "active",
         },
         {
@@ -247,7 +248,7 @@ export const translations = {
           ],
           url: "https://origendelsur.com.ar/",
           imageUrl:
-            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1774722164/portfolio/origendelsur_screenshot_biakll.png",
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605832/portfolio/origendelsur_screenshot_biakll.png",
           status: "active",
         },
         {
@@ -257,7 +258,7 @@ export const translations = {
           technologies: ["React", "Next.js", "TypeScript", "NestJS", "OAuth"],
           url: null,
           imageUrl:
-            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1774722343/portfolio/slotify_screenshot_lpvdqs.png",
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605569/portfolio/slotify_screenshot_lpvdqs.png",
           status: "development",
         },
       ],
