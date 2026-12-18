@@ -194,26 +194,19 @@ export default async function HomePage({ params }: PageProps) {
             </div>
           </div>
           <div className="project-rows">
-            <a
-              href="https://origendelsur.com.ar/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span>02</span>
-              <strong>{t.resume.projectsSection.rows[0].title}</strong>
-              <p>{t.resume.projectsSection.rows[0].description}</p>
-              <ArrowUpRight size={18} />
-            </a>
-            <a
-              href="https://www.team-builder.com.ar/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span>03</span>
-              <strong>{t.resume.projectsSection.rows[1].title}</strong>
-              <p>{t.resume.projectsSection.rows[1].description}</p>
-              <ArrowUpRight size={18} />
-            </a>
+            {t.resume.projectsSection.rows.map((project, index) => (
+              <a
+                key={project.title}
+                href={project.url}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span>0{index + 2}</span>
+                <strong>{project.title}</strong>
+                <p>{project.description}</p>
+                <ArrowUpRight size={18} />
+              </a>
+            ))}
           </div>
         </section>
 
