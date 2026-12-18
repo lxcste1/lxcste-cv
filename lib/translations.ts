@@ -272,7 +272,7 @@ export const translations = {
           url: null,
           imageUrl:
             "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797606095/portfolio/lanacomments_screenshot_jzsdyl.png",
-          status: "active",
+          status: "development",
         },
         {
           title: "Slotify",
