@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Suspense } from "react";
-import { Github, Linkedin } from "lucide-react";
+import { Download, Github, Linkedin } from "lucide-react";
 import { LanguageSwitcher } from "@/components/language-switcher/LanguageSwitcher";
 import { MobileMenu } from "@/components/mobile-menu/MobileMenu";
 
@@ -10,6 +10,11 @@ interface HeaderProps {
 }
 
 export function Header({ nav, lang }: Readonly<HeaderProps>) {
+  const cvHref =
+    lang === "es"
+      ? "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797603502/portfolio/cv/Lucas_Tello_CV_ES_ihvesp.pdf"
+      : "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797603501/portfolio/cv/Lucas_Tello_CV_EN_w43a3p.pdf";
+
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <div className="max-w-6xl mx-auto px-6 py-4">
@@ -60,6 +65,16 @@ export function Header({ nav, lang }: Readonly<HeaderProps>) {
               aria-label="LinkedIn"
             >
               <Linkedin className="h-5 w-5" />
+            </a>
+            <a
+              href={cvHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-muted-foreground hover:text-foreground transition-colors"
+              aria-label={lang === "es" ? "Descargar CV" : "Download CV"}
+            >
+              CV
+              <Download className="h-4 w-4" />
             </a>
 
             <div className="ml-4">
