@@ -233,8 +233,12 @@ export default async function HomePage({ params }: PageProps) {
           </div>
           <div>
             <p>{t.resume.education.foundation}</p>
-            <strong>{t.resume.education.foundationRole}</strong>
-            <span>{t.resume.education.foundationDesc}</span>
+            {t.resume.education.foundationItems.map((item) => (
+              <div key={item.title}>
+                <strong>{item.title}</strong>
+                <span>{item.detail}</span>
+              </div>
+            ))}
           </div>
           <a href={`${lang}/contact`}>
             {t.resume.cta} <ArrowUpRight size={18} />
