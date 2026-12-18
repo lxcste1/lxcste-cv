@@ -94,6 +94,177 @@ export const translations = {
           status: "active",
         }
         {
+          title: "LANAcomments",
+          description:
+            "Widget de comentarios integrable para sitios web, con autenticación, moderación y gestión de conversaciones.",
+          technologies: ["React", "TypeScript", "Supabase", "Google Auth"],
+          url: null,
+          imageUrl:
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797606095/portfolio/lanacomments_screenshot_jzsdyl.png",
+          status: "development",
+        },
+      ],
+    },
+    resume: {
+      hero: {
+        eyebrow: "Desarrollador Frontend / Dublín, Irlanda · Abierto a trasladarme a España",
+        heading: "Construyendo productos digitales con sistemas frontend modernos.",
+        summary: "Soy Lucas Tello, Desarrollador Frontend con más de 5 años de experiencia creando aplicaciones web y productos digitales con React, Next.js y TypeScript. Tengo experiencia en arquitectura frontend, bibliotecas de componentes, sistemas de diseño, e-commerce, integraciones de APIs, GraphQL y testing.",
+        cta: "Ver proyectos seleccionados",
+        contact: "Contactame",
+      },
+      currently: {
+        label: "Actualmente",
+        ariaLabel: "En este momento",
+        items: [
+          " Construyendo sistemas frontend compartidos en La Nacion",
+          " Desarrollando Slotify, un SaaS multi-tenant",
+          " Integrando IA al flujo de ingenieria",
+        ],
+      },
+      profile: {
+        eyebrow: "Perfil",
+        statement: "Combino pensamiento de producto con oficio frontend: desde arquitectura de componentes y design systems hasta performance, SEO y los detalles que hacen que una interfaz se sienta natural.",
+      },
+      openToRemote: "Ciudadano de la UE · No requiere visa de trabajo dentro de la UE",
+      experienceSection: {
+        eyebrow: "01 / Experiencia",
+        title: "Experiencia entregando interfaces utiles y escalables.",
+      },
+      expertise: {
+        eyebrow: "02 / Especialidad",
+        title: "Los problemas de ingenieria que disfruto resolver.",
+        items: [
+          "Arquitectura Frontend",
+          "Design Systems",
+          "Ingenieria de Producto",
+          "Performance y Core Web Vitals",
+          "SEO Tecnico",
+          "Desarrollo Aumentado con IA",
+        ],
+      },
+      ai: {
+        eyebrow: "03 / Ingenieria con IA",
+        heading: "La IA es parte de mi sistema de desarrollo, no una etiqueta.",
+        description: "Uso Specification Driven Development, OpenSpec, OpenCode y agentes especializados para hacer mas deliberados el planning, la implementacion, la documentacion y el review. El objetivo son mejores decisiones y software de mayor calidad, no atajos.",
+      },
+      projectsSection: {
+        eyebrow: "04 / Proyectos seleccionados",
+        title: "Proyectos construidos a partir del problema.",
+        flagship: {
+          label: "Proyecto principal / En desarrollo",
+          title: "Slotify",
+          description: "Definí el problema del producto, el alcance del MVP y los requerimientos de una plataforma SaaS multiempresa para gestionar turnos y clases. Diseñé reglas reutilizables para reservas, servicios, capacidad, roles, horarios recurrentes y recuperación de clases.",
+          details: { architecture: "Architecture", stack: "Stack", focus: "Focus", archValue: "Multi-tenant SaaS", stackValue: "React / Next.js / TypeScript", focusValue: "Reusable systems / Product UX" },
+        },
+        rows: [
+          { title: "Team Builder", description: "Aplicación web para gestionar equipos, jugadores, partidos, votaciones e invitaciones. Alcanzó 100 usuarios activos.", url: "https://www.team-builder.com.ar/" },
+          { title: "Origen del Sur", description: "E-commerce de mates artesanales y accesorios: catálogo de 50 productos y más de 200 ventas.", url: "https://origendelsur.com.ar/" },
+          { title: "Regalito", description: "Aplicación de amigo invisible con autenticación, invitaciones personalizadas y webhooks transaccionales.", url: "https://regalitoapp.com.ar/" },
+        ],
+      },
+      technology: {
+        eyebrow: "05 / Herramientas",
+        title: "Tecnologias elegidas para entregar productos confiables.",
+      },
+      education: {
+        label: "Educacion",
+        degree: "Ingenieria en Informatica",
+        period: "UNDAV / 2019 - Actualidad",
+        foundation: "Formación complementaria",
+        foundationItems: [
+          { title: "Programación avanzada", detail: "React, Angular y Node.js (Express) · UTN / 2021" },
+          { title: "Programación web", detail: "HTML, CSS, JavaScript, MySQL y PHP · UTN / 2016" },
+        ],
+      },
+      cta: "Construyamos algo con criterio",
+    },
+  },
+  en: {
+    nav: {
+      home: "Home",
+      projects: "Projects",
+      contact: "Contact",
+    },
+    footer: {
+      rights: "All rights reserved.",
+    },
+    contact: {
+      title: "Contact",
+      subtitle: "Have a project in mind? Let's talk!",
+      info: {
+        title: "Contact information",
+        email: "Email",
+        location: "Location",
+        locationValue: "Dublin, Ireland",
+        social: "Social media",
+      },
+      form: {
+        name: "Name",
+        namePlaceholder: "Your name",
+        email: "Email",
+        emailPlaceholder: "you@email.com",
+        subject: "Subject",
+        subjectPlaceholder: "What do you want to talk about?",
+        message: "Message",
+        messagePlaceholder: "Tell me about your project...",
+        send: "Send message",
+        sending: "Sending...",
+        success: "Message sent successfully. I'll get back to you soon.",
+        error: "There was an error sending the message. Please try again.",
+      },
+    },
+    projects: {
+      title: "Projects",
+      subtitle:
+        "A selection of personal and professional projects I've worked on.",
+      viewProject: "View project",
+      inDevelopment: "In development",
+      comingSoon: "Coming soon",
+      items: [
+        {
+          title: "Team Builder",
+          description:
+            "Web application designed for creating and managing football teams, optimizing match organization in an intuitive way.",
+          technologies: [
+            "React",
+            "Next.js",
+            "TypeScript",
+            "Tailwind CSS",
+            "Firebase",
+          ],
+          url: "https://www.team-builder.com.ar/",
+          imageUrl:
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605719/portfolio/team-builder_screenshot_uqn96j.png",
+          status: "active",
+        },
+        {
+          title: "Origen del Sur",
+          description:
+            "E-commerce specialized in selling mates and artisanal accessories, focused on providing a smooth and aesthetic shopping experience.",
+          technologies: [
+            "React",
+            "Next.js",
+            "TypeScript",
+            "Tailwind CSS",
+            "Supabase",
+          ],
+          url: "https://origendelsur.com.ar/",
+          imageUrl:
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605832/portfolio/origendelsur_screenshot_biakll.png",
+          status: "active",
+        },
+        {
+          title: "Regalito",
+          description:
+            "Web application for organizing online Secret Santa exchanges, with Google and email OTP authentication, personalized invitations and reliable webhook processing.",
+          technologies: ["Next.js", "React", "TypeScript", "Supabase", "Resend", "Webhooks"],
+          url: "https://regalitoapp.com.ar/",
+          imageUrl:
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797606108/portfolio/regalito_screenshot_emkaur.png",
+          status: "active",
+        },
+        {
           title: "Slotify",
           description:
             "SaaS platform for appointment management and booking, focused on simplifying the schedule of professionals and entrepreneurs.",
@@ -106,7 +277,7 @@ export const translations = {
         {
           title: "LANAcomments",
           description:
-            "Widget de comentarios integrable para sitios web, con autenticación, moderación y gestión de conversaciones.",
+            "Embeddable comments widget for websites, featuring authentication, moderation and conversation management.",
           technologies: ["React", "TypeScript", "Supabase", "Google Auth"],
           url: null,
           imageUrl:
