@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Github, Linkedin, Mail, Menu } from "lucide-react";
+import { Download, Github, Linkedin, Mail, Menu } from "lucide-react";
 import {
   Drawer,
   DrawerClose,
@@ -36,6 +36,11 @@ export function MobileMenu({ nav, lang }: MobileMenuProps) {
   ];
 
   const socialLabel = lang === "es" ? "Redes" : "Social";
+  const cvLabel = lang === "es" ? "Descargar CV" : "Download CV";
+  const cvHref =
+    lang === "es"
+      ? "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797603502/portfolio/cv/Lucas_Tello_CV_ES_ihvesp.pdf"
+      : "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797603501/portfolio/cv/Lucas_Tello_CV_EN_w43a3p.pdf";
 
   return (
     <Drawer direction="right">
@@ -52,7 +57,7 @@ export function MobileMenu({ nav, lang }: MobileMenuProps) {
               {EMAIL}
             </a>
           </DrawerTitle>
-          <DrawerDescription>Buenos Aires, Argentina</DrawerDescription>
+          <DrawerDescription>{lang === "es" ? "Dublín, Irlanda" : "Dublin, Ireland"}</DrawerDescription>
         </DrawerHeader>
 
         <nav className="flex flex-col gap-6 px-6 pb-8">
@@ -68,6 +73,20 @@ export function MobileMenu({ nav, lang }: MobileMenuProps) {
               </DrawerClose>
             ))}
           </div>
+
+          <div className="h-px bg-border" />
+
+          <DrawerClose asChild>
+            <a
+              href={cvHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-3 text-muted-foreground hover:text-foreground transition-colors"
+            >
+              <Download className="h-5 w-5" />
+              {cvLabel}
+            </a>
+          </DrawerClose>
 
           <div className="h-px bg-border" />
 

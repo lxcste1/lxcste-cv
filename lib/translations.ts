@@ -15,7 +15,7 @@ export const translations = {
         title: "Información de contacto",
         email: "Email",
         location: "Ubicación",
-        locationValue: "Buenos Aires, Argentina",
+        locationValue: "Dublín, Irlanda",
         social: "Redes sociales",
       },
       form: {
@@ -54,7 +54,7 @@ export const translations = {
           ],
           url: "https://www.team-builder.com.ar/",
           imageUrl:
-            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1774652107/portfolio/team-builder_screenshot_uqn96j.png",
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605719/portfolio/team-builder_screenshot_uqn96j.png",
           status: "active",
         },
         {
@@ -70,7 +70,17 @@ export const translations = {
           ],
           url: "https://origendelsur.com.ar/",
           imageUrl:
-            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1774722164/portfolio/origendelsur_screenshot_biakll.png",
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605832/portfolio/origendelsur_screenshot_biakll.png",
+          status: "active",
+        },
+        {
+          title: "Regalito",
+          description:
+            "Aplicación web para organizar intercambios digitales de amigo invisible, con autenticación de Google y OTP por email, invitaciones personalizadas y procesamiento confiable de webhooks.",
+          technologies: ["Next.js", "React", "TypeScript", "Supabase", "Resend", "Webhooks"],
+          url: "https://regalitoapp.com.ar/",
+          imageUrl:
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797606108/portfolio/regalito_screenshot_emkaur.png",
           status: "active",
         },
         {
@@ -78,18 +88,28 @@ export const translations = {
           description:
             "Plataforma SaaS para la gestión y reserva de turnos, enfocada en simplificar la agenda de profesionales y emprendedores.",
           technologies: ["React", "Next.js", "TypeScript", "NestJS", "OAuth"],
+          url: "https://slotify.ar",
+          imageUrl:
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605569/portfolio/slotify_screenshot_lpvdqs.png",
+          status: "active",
+        },
+        {
+          title: "LANAcomments",
+          description:
+            "Widget de comentarios integrable para sitios web, con autenticación, moderación y gestión de conversaciones.",
+          technologies: ["React", "TypeScript", "Supabase", "Google Auth"],
           url: null,
           imageUrl:
-            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1774722343/portfolio/slotify_screenshot_lpvdqs.png",
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797606095/portfolio/lanacomments_screenshot_jzsdyl.png",
           status: "development",
         },
       ],
     },
     resume: {
       hero: {
-        eyebrow: "Ingeniero frontend / Buenos Aires, Argentina",
+        eyebrow: "Desarrollador Frontend / Dublín, Irlanda · Abierto a trasladarme a España",
         heading: "Construyendo productos digitales con sistemas frontend modernos.",
-        summary: "Soy Lucas Tello, Ingeniero Frontend con mas de 5 años de experiencia creando aplicaciones web escalables, librerias reutilizables de componentes y experiencias de producto con React, Next.js y TypeScript.",
+        summary: "Soy Lucas Tello, Desarrollador Frontend con más de 5 años de experiencia creando aplicaciones web y productos digitales con React, Next.js y TypeScript. Tengo experiencia en arquitectura frontend, bibliotecas de componentes, sistemas de diseño, e-commerce, integraciones de APIs, GraphQL y testing.",
         cta: "Ver proyectos seleccionados",
         contact: "Contactame",
       },
@@ -106,7 +126,7 @@ export const translations = {
         eyebrow: "Perfil",
         statement: "Combino pensamiento de producto con oficio frontend: desde arquitectura de componentes y design systems hasta performance, SEO y los detalles que hacen que una interfaz se sienta natural.",
       },
-      openToRemote: "Abierto a oportunidades remotas",
+      openToRemote: "Ciudadano de la UE · No requiere visa de trabajo dentro de la UE",
       experienceSection: {
         eyebrow: "01 / Experiencia",
         title: "Experiencia entregando interfaces utiles y escalables.",
@@ -134,12 +154,13 @@ export const translations = {
         flagship: {
           label: "Proyecto principal / En desarrollo",
           title: "Slotify",
-          description: "Una plataforma SaaS multi-tenant para negocios basados en turnos: centros de estetica, pilates y gimnasios. Diseñada desde cero con configuracion por organizacion, acceso por roles, reservas online y una experiencia administrativa enfocada en la operacion.",
-          details: { architecture: "Architecture", stack: "Stack", focus: "Focus", archValue: "Multi-tenant SaaS", stackValue: "Next.js / TypeScript / Supabase", focusValue: "Reusable systems / Product UX" },
+          description: "Definí el problema del producto, el alcance del MVP y los requerimientos de una plataforma SaaS multiempresa para gestionar turnos y clases. Diseñé reglas reutilizables para reservas, servicios, capacidad, roles, horarios recurrentes y recuperación de clases.",
+          details: { architecture: "Architecture", stack: "Stack", focus: "Focus", archValue: "Multi-tenant SaaS", stackValue: "React / Next.js / TypeScript", focusValue: "Reusable systems / Product UX" },
         },
         rows: [
-          { title: "Origen del Sur", description: "Experiencia ecommerce enfocada en identidad visual, SEO y una compra sin friccion." },
-          { title: "Team Builder", description: "Aplicacion de gestion de equipos y partidos con una interfaz practica y centrada en el jugador." },
+          { title: "Team Builder", description: "Aplicación web para gestionar equipos, jugadores, partidos, votaciones e invitaciones. Alcanzó 100 usuarios activos.", url: "https://www.team-builder.com.ar/" },
+          { title: "Origen del Sur", description: "E-commerce de mates artesanales y accesorios: catálogo de 50 productos y más de 200 ventas.", url: "https://origendelsur.com.ar/" },
+          { title: "Regalito", description: "Aplicación de amigo invisible con autenticación, invitaciones personalizadas y webhooks transaccionales.", url: "https://regalitoapp.com.ar/" },
         ],
       },
       technology: {
@@ -150,9 +171,11 @@ export const translations = {
         label: "Educacion",
         degree: "Ingenieria en Informatica",
         period: "UNDAV / 2019 - Actualidad",
-        foundation: "Base",
-        foundationRole: "Operaciones de Infraestructura",
-        foundationDesc: "Sistemas, disponibilidad y monitoreo",
+        foundation: "Formación complementaria",
+        foundationItems: [
+          { title: "Programación avanzada", detail: "React, Angular y Node.js (Express) · UTN / 2021" },
+          { title: "Programación web", detail: "HTML, CSS, JavaScript, MySQL y PHP · UTN / 2016" },
+        ],
       },
       cta: "Construyamos algo con criterio",
     },
@@ -173,7 +196,7 @@ export const translations = {
         title: "Contact information",
         email: "Email",
         location: "Location",
-        locationValue: "Buenos Aires, Argentina",
+        locationValue: "Dublin, Ireland",
         social: "Social media",
       },
       form: {
@@ -212,7 +235,7 @@ export const translations = {
           ],
           url: "https://www.team-builder.com.ar/",
           imageUrl:
-            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1774652107/portfolio/team-builder_screenshot_uqn96j.png",
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605719/portfolio/team-builder_screenshot_uqn96j.png",
           status: "active",
         },
         {
@@ -228,7 +251,17 @@ export const translations = {
           ],
           url: "https://origendelsur.com.ar/",
           imageUrl:
-            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1774722164/portfolio/origendelsur_screenshot_biakll.png",
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605832/portfolio/origendelsur_screenshot_biakll.png",
+          status: "active",
+        },
+        {
+          title: "Regalito",
+          description:
+            "Web application for organizing online Secret Santa exchanges, with Google and email OTP authentication, personalized invitations and reliable webhook processing.",
+          technologies: ["Next.js", "React", "TypeScript", "Supabase", "Resend", "Webhooks"],
+          url: "https://regalitoapp.com.ar/",
+          imageUrl:
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797606108/portfolio/regalito_screenshot_emkaur.png",
           status: "active",
         },
         {
@@ -236,18 +269,28 @@ export const translations = {
           description:
             "SaaS platform for appointment management and booking, focused on simplifying the schedule of professionals and entrepreneurs.",
           technologies: ["React", "Next.js", "TypeScript", "NestJS", "OAuth"],
+          url: "https://slotify.ar",
+          imageUrl:
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605569/portfolio/slotify_screenshot_lpvdqs.png",
+          status: "active",
+        },
+        {
+          title: "LANAcomments",
+          description:
+            "Embeddable comments widget for websites, featuring authentication, moderation and conversation management.",
+          technologies: ["React", "TypeScript", "Supabase", "Google Auth"],
           url: null,
           imageUrl:
-            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1774722343/portfolio/slotify_screenshot_lpvdqs.png",
+            "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797606095/portfolio/lanacomments_screenshot_jzsdyl.png",
           status: "development",
         },
       ],
     },
     resume: {
       hero: {
-        eyebrow: "Frontend engineer / Buenos Aires, Argentina",
+        eyebrow: "Frontend Developer / Dublin, Ireland · Open to relocating to Spain",
         heading: "Building considered digital products with modern frontend systems.",
-        summary: "I'm Lucas Tello, a Frontend Engineer with 5+ years of experience building scalable web applications, reusable component libraries and product experiences with React, Next.js and TypeScript.",
+        summary: "I'm Lucas Tello, a Frontend Developer with 5+ years of experience building web applications and digital products with React, Next.js and TypeScript. Experienced in frontend architecture, reusable component libraries, design systems, ecommerce, API integrations, GraphQL and frontend testing.",
         cta: "Explore selected work",
         contact: "Get in touch",
       },
@@ -264,7 +307,7 @@ export const translations = {
         eyebrow: "Profile",
         statement: "I pair product thinking with frontend craft - from component architecture and design systems to performance, SEO and the details that make an interface feel inevitable.",
       },
-      openToRemote: "Open to remote opportunities",
+      openToRemote: "EU citizen · No work visa required within the EU",
       experienceSection: {
         eyebrow: "01 / Experience",
         title: "A track record of shipping useful, scalable interfaces.",
@@ -292,12 +335,13 @@ export const translations = {
         flagship: {
           label: "Flagship project / In development",
           title: "Slotify",
-          description: "A multi-tenant SaaS platform for appointment-based businesses: beauty studios, pilates centers and gyms. Designed from the ground up around organization-level configuration, role-based access, online booking and an operations-focused admin experience.",
+          description: "Defined the product problem, MVP scope and requirements for a multi-tenant appointment and class-management platform. Designed reusable rules for bookings, services, capacity, roles, recurring schedules and class recovery.",
           details: { architecture: "Architecture", stack: "Stack", focus: "Focus", archValue: "Multi-tenant SaaS", stackValue: "Next.js / TypeScript / Supabase", focusValue: "Reusable systems / Product UX" },
         },
         rows: [
-          { title: "Origen del Sur", description: "Commerce experience shaped around visual identity, SEO and a frictionless purchase path." },
-          { title: "Team Builder", description: "Team and match-management application with a practical, player-first interface." },
+          { title: "Team Builder", description: "Team and player management, match organization, voting and invitations. Reached 100 active users.", url: "https://www.team-builder.com.ar/" },
+          { title: "Origen del Sur", description: "E-commerce for handcrafted mate gourds and accessories: 50 published products and over 200 sales.", url: "https://origendelsur.com.ar/" },
+          { title: "Regalito", description: "Secret Santa app with authentication, personalized invitations and transactional webhooks.", url: "https://regalitoapp.com.ar/" },
         ],
       },
       technology: {
@@ -308,9 +352,11 @@ export const translations = {
         label: "Education",
         degree: "Computer Science Engineering",
         period: "UNDAV / 2019 - Present",
-        foundation: "Foundation",
-        foundationRole: "Infrastructure Operations",
-        foundationDesc: "Systems, availability and monitoring",
+        foundation: "Additional training",
+        foundationItems: [
+          { title: "Advanced Programming", detail: "React, Angular and Node.js (Express) · UTN / 2021" },
+          { title: "Web Development", detail: "HTML, CSS, JavaScript, MySQL and PHP · UTN / 2016" },
+        ],
       },
       cta: "Let's build something considered",
     },

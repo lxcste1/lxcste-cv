@@ -2,28 +2,28 @@ import type { ExperienceItem } from "@/types/resume";
 
 export const experience: ExperienceItem[] = [
   {
-    company: "La Nacion",
-    role: "Frontend Engineer",
+    company: "La Nación",
+    role: "Frontend Developer",
     period: "Apr 2024 - Present",
     description:
-      "Build and evolve reusable React component libraries used across La Nacion's digital products. Contribute to Canchallena's redesign and ship product features with a focus on maintainability, performance and accessible user experiences.",
-    stack: ["React", "TypeScript", "Component libraries", "Performance"],
+      "Develop and maintain reusable React component libraries used across multiple digital products. Contribute to the Canchallena redesign and implement frontend features focused on maintainability, reusability, accessibility and performance.",
+    stack: ["React", "React Testing Library", "Redux Toolkit", "GraphQL"],
   },
   {
     company: "PinApp",
     role: "Frontend Developer",
     period: "Aug 2023 - Jan 2024",
     description:
-      "Developed and maintained custom ecommerce experiences for major Peruvian retailers on VTEX IO, collaborating across teams to deliver reliable, brand-specific storefront components.",
-    stack: ["React", "VTEX IO", "Styled Components"],
+      "Developed tailored ecommerce experiences for retailers in Peru using VTEX IO. Collaborated with cross-functional teams to deliver reusable components aligned with each brand.",
+    stack: ["React", "GraphQL", "VTEX IO", "Styled Components"],
   },
   {
     company: "TOBS",
     role: "Frontend Developer",
     period: "Apr 2021 - Aug 2023",
     description:
-      "Delivered ecommerce features, API integrations and responsive interfaces. Helped migrate storefronts from VTEX Legacy to VTEX IO while improving reusable frontend patterns.",
-    stack: ["React", "Next.js", "VTEX IO", "REST APIs"],
+      "Implemented ecommerce features, API integrations and responsive user interfaces. Contributed to migrations from VTEX Legacy to VTEX IO and improved reusable frontend patterns.",
+    stack: ["React", "Next.js", "GraphQL", "VTEX IO", "REST APIs"],
   },
 ];
 
@@ -32,77 +32,49 @@ export const localizedExperience: Record<"es" | "en", ExperienceItem[]> = {
   es: [
     {
       ...experience[0],
-      role: "Ingeniero Frontend",
+      role: "Desarrollador Frontend",
       period: "Abr 2024 - Actualidad",
       description:
-        "Desarrollo y evoluciono librerias reutilizables de componentes React para los productos digitales de La Nacion. Participo en el rediseño de Canchallena y entrego funcionalidades con foco en mantenibilidad, performance y accesibilidad.",
+        "Desarrollo y mantengo bibliotecas reutilizables de componentes React utilizadas en múltiples productos digitales. Participo en el rediseño de Canchallena e implemento funcionalidades con foco en mantenibilidad, reutilización, accesibilidad y rendimiento.",
     },
     {
       ...experience[1],
       role: "Desarrollador Frontend",
       period: "Ago 2023 - Ene 2024",
       description:
-        "Desarrolle y mantuve experiencias ecommerce personalizadas para retailers de Peru en VTEX IO, colaborando con distintos equipos para entregar componentes confiables y alineados con cada marca.",
+        "Desarrollé experiencias de comercio electrónico personalizadas para retailers de Perú utilizando VTEX IO. Colaboré con equipos multidisciplinarios para entregar componentes reutilizables y alineados con cada marca.",
     },
     {
       ...experience[2],
       role: "Desarrollador Frontend",
       period: "Abr 2021 - Ago 2023",
       description:
-        "Implemente funcionalidades ecommerce, integraciones de APIs e interfaces responsive. Colabore en la migracion de tiendas de VTEX Legacy a VTEX IO y en la mejora de patrones reutilizables.",
+        "Implementé funcionalidades de comercio electrónico, integraciones con APIs e interfaces adaptables. Participé en migraciones de VTEX Legacy a VTEX IO y mejoré patrones frontend reutilizables.",
     },
   ],
 };
 
 const technologyCategories: [string, ...string[]][] = [
-  ["Frontend", "React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS"],
-  ["UI systems", "shadcn/ui", "Radix UI", "Storybook", "Design Systems", "CVA"],
-  [
-    "Data & state",
-    "Supabase",
-    "PostgreSQL",
-    "Firebase",
-    "Zustand",
-    "React Query",
-  ],
-  ["Quality", "Playwright", "Jest", "Accessibility", "SEO", "Core Web Vitals"],
+  ["Frontend", "React", "Next.js", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS"],
+  ["Architecture & UI", "Frontend Architecture", "Design Systems", "Component Libraries", "Storybook", "shadcn/ui", "Radix UI"],
+  ["State & data", "Redux Toolkit", "Zustand", "React Query", "GraphQL", "REST APIs"],
+  ["Testing & quality", "React Testing Library", "Jest", "Playwright", "Web Accessibility", "Core Web Vitals", "Web Performance"],
+  ["Backend & databases", "Supabase", "PostgreSQL", "Firebase", "Prisma", "OAuth"],
+  ["DevOps & CI/CD", "Docker", "GitHub Actions", "Azure DevOps", "Azure Pipelines"],
+  ["AI-assisted development", "AI Agents", "Specification Driven Development (SDD)", "OpenSpec", "OpenCode", "Prompt Engineering", "Google GenAI"],
+  ["E-commerce & integrations", "VTEX IO", "VTEX Legacy", "Styled Components", "Resend", "Webhooks"],
 ];
 
-export const localizedTechnology: Record<"es" | "en", [string, ...string[]][]> =
-  {
-    en: technologyCategories,
-    es: [
-      [
-        "Frontend",
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Tailwind CSS",
-      ],
-      [
-        "Sistemas de UI",
-        "shadcn/ui",
-        "Radix UI",
-        "Storybook",
-        "Design Systems",
-        "CVA",
-      ],
-      [
-        "Datos y estado",
-        "Supabase",
-        "PostgreSQL",
-        "Firebase",
-        "Zustand",
-        "React Query",
-      ],
-      [
-        "Calidad",
-        "Playwright",
-        "Jest",
-        "Accesibilidad",
-        "SEO",
-        "Core Web Vitals",
-      ],
-    ],
-  };
+export const localizedTechnology: Record<"es" | "en", [string, ...string[]][]> = {
+  en: technologyCategories,
+  es: [
+    ["Frontend", "React", "Next.js", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS"],
+    ["Arquitectura e interfaz", "Arquitectura frontend", "Sistemas de diseño", "Bibliotecas de componentes", "Storybook", "shadcn/ui", "Radix UI"],
+    ["Estado y datos", "Redux Toolkit", "Zustand", "React Query", "GraphQL", "APIs REST"],
+    ["Testing y calidad", "React Testing Library", "Jest", "Playwright", "Accesibilidad web", "Core Web Vitals", "Rendimiento web"],
+    ["Backend y bases de datos", "Supabase", "PostgreSQL", "Firebase", "Prisma", "OAuth"],
+    ["DevOps y CI/CD", "Docker", "GitHub Actions", "Azure DevOps", "Azure Pipelines"],
+    ["Desarrollo asistido por IA", "Agentes de IA", "SDD", "OpenSpec", "OpenCode", "Ingeniería de prompts", "Google GenAI"],
+    ["E-commerce e integraciones", "VTEX IO", "VTEX Legacy", "Styled Components", "Resend", "Webhooks"],
+  ],
+};
