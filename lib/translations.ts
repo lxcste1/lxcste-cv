@@ -88,10 +88,10 @@ export const translations = {
           description:
             "Widget de comentarios integrable para sitios web, con autenticación, moderación y gestión de conversaciones.",
           technologies: ["React", "TypeScript", "Supabase", "Google Auth"],
-          url: "https://github.com/lxcste1/lanacomments",
+          url: null,
           imageUrl:
             "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797606095/portfolio/lanacomments_screenshot_jzsdyl.png",
-          status: "active",
+          status: "development",
         },
         {
           title: "Slotify",
@@ -267,7 +267,7 @@ export const translations = {
           description:
             "Embeddable comments widget for websites, featuring authentication, moderation and conversation management.",
           technologies: ["React", "TypeScript", "Supabase", "Google Auth"],
-          url: "https://github.com/lxcste1/lanacomments",
+          url: null,
           imageUrl:
             "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797606095/portfolio/lanacomments_screenshot_jzsdyl.png",
           status: "active",
