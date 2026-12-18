@@ -37,7 +37,10 @@ export function MobileMenu({ nav, lang }: MobileMenuProps) {
 
   const socialLabel = lang === "es" ? "Redes" : "Social";
   const cvLabel = lang === "es" ? "Descargar CV" : "Download CV";
-  const cvHref = lang === "es" ? "/cv/Lucas_Tello_CV_ES.pdf" : "/cv/Lucas_Tello_CV_EN.pdf";
+  const cvHref =
+    lang === "es"
+      ? "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797603502/portfolio/cv/Lucas_Tello_CV_ES_ihvesp.pdf"
+      : "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797603501/portfolio/cv/Lucas_Tello_CV_EN_w43a3p.pdf";
 
   return (
     <Drawer direction="right">
@@ -76,7 +79,8 @@ export function MobileMenu({ nav, lang }: MobileMenuProps) {
           <DrawerClose asChild>
             <a
               href={cvHref}
-              download
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center gap-3 text-muted-foreground hover:text-foreground transition-colors"
             >
               <Download className="h-5 w-5" />
