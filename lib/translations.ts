@@ -173,8 +173,8 @@ export const translations = {
         period: "UNDAV / 2019 - Actualidad",
         foundation: "Formación complementaria",
         foundationItems: [
-          { title: "Programación avanzada", detail: "UTN / 2021" },
-          { title: "Programación web", detail: "React, Angular y Node.js (Express) / 2016" },
+          { title: "Programación avanzada", detail: "React, Angular y Node.js (Express) · UTN / 2021" },
+          { title: "Programación web", detail: "HTML, CSS, JavaScript, MySQL y PHP · UTN / 2016" },
         ],
       },
       cta: "Construyamos algo con criterio",
@@ -354,8 +354,8 @@ export const translations = {
         period: "UNDAV / 2019 - Present",
         foundation: "Additional training",
         foundationItems: [
-          { title: "Advanced Programming", detail: "UTN / 2021" },
-          { title: "Web Development", detail: "React, Angular and Node.js (Express) / 2016" },
+          { title: "Advanced Programming", detail: "React, Angular and Node.js (Express) · UTN / 2021" },
+          { title: "Web Development", detail: "HTML, CSS, JavaScript, MySQL and PHP · UTN / 2016" },
         ],
       },
       cta: "Let's build something considered",
