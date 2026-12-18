@@ -92,7 +92,7 @@ export const translations = {
           imageUrl:
             "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605569/portfolio/slotify_screenshot_lpvdqs.png",
           status: "active",
-        }
+        },
         {
           title: "LANAcomments",
           description:
@@ -273,7 +273,7 @@ export const translations = {
           imageUrl:
             "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605569/portfolio/slotify_screenshot_lpvdqs.png",
           status: "active",
-        }
+        },
         {
           title: "LANAcomments",
           description:
