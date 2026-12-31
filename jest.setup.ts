@@ -30,15 +30,13 @@ jest.mock("next/navigation", () => ({
 
 jest.mock("lucide-react", () => {
   const actual = jest.requireActual("lucide-react");
+  const { createElement } = jest.requireActual<typeof import("react")>("react");
   const handler: ProxyHandler<typeof actual> = {
     get: (_target, prop: string) => {
       if (prop === "$$typeof" || prop === "toString" || prop === "then") {
         return undefined;
       }
-      return (props: Record<string, unknown>) => ({
-        type: "span",
-        props: { ...props, "data-icon": prop },
-      });
+      return (props: Record<string, unknown>) => createElement("span", { ...props, "data-icon": prop });
     },
   };
   return new Proxy(actual, handler);

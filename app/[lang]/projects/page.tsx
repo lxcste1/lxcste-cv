@@ -45,6 +45,11 @@ export default async function ProjectsPage({ params }: PageProps) {
               />
             ))}
           </div>
+          <section className="mt-12 border border-border rounded-xl bg-card p-6 sm:p-8" aria-labelledby="experimental-project-title">
+            <p className="eyebrow">{t.experiment.status}</p>
+            <h2 id="experimental-project-title" className="mt-3 text-2xl font-semibold">{t.experiment.title}</h2>
+            <p className="mt-4 text-muted-foreground leading-relaxed">{t.experiment.description}</p>
+          </section>
         </div>
       </main>
     </div>

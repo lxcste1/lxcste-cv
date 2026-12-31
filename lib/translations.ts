@@ -1,5 +1,23 @@
 export const translations = {
   es: {
+    metadata: {
+      title: "Lucas Tello | Product Engineer",
+      description: "Product Engineer con más de 5 años de experiencia profesional en frontend. Construcción de productos con React, TypeScript e integración experimental de IA.",
+    },
+    cv: {
+      title: "Currículums",
+      description: "Elegí el perfil y el idioma que mejor se adapten a la oportunidad.",
+      download: "Descargar CV",
+      product: "Product Engineer",
+      frontend: "Desarrollador Frontend",
+      es: "Español",
+      en: "Inglés",
+    },
+    experiment: {
+      title: "NT Pinturas — Prospección comercial con IA",
+      status: "Proyecto experimental",
+      description: "Structured Outputs con Zod y validación de evidencia; AI Evals independientes del proveedor con 30 casos sintéticos; Tool Calling con herramientas de solo lectura simuladas, límites de ejecución, observabilidad y tests deterministas. Evaluación de Gemini bajo ejecución explícita y controlada, sin integración productiva del CRM.",
+    },
     nav: {
       home: "Inicio",
       projects: "Proyectos",
@@ -10,12 +28,13 @@ export const translations = {
     },
     contact: {
       title: "Contacto",
-      subtitle: "¿Tenés un proyecto en mente? ¡Hablemos!",
+      subtitle: "¿Tenés una oportunidad laboral o un proyecto en mente? Hablemos.",
       info: {
         title: "Información de contacto",
         email: "Email",
-        location: "Ubicación",
-        locationValue: "Dublín, Irlanda",
+        phone: "Teléfono",
+        location: "Disponibilidad",
+        locationValue: "Ciudadano de la UE · Disponible para trasladarme a España",
         social: "Redes sociales",
       },
       form: {
@@ -44,12 +63,14 @@ export const translations = {
         {
           title: "Team Builder",
           description:
-            "Aplicación web diseñada para la creación y gestión de equipos de fútbol, optimizando la organización de partidos de forma intuitiva.",
+            "Producto para organizar partidos, votar, invitar jugadores y balancear equipos. Integra Supabase y Zustand; alcanzó 100 usuarios activos.",
           technologies: [
             "React",
             "Next.js",
             "TypeScript",
             "Tailwind CSS",
+            "Supabase",
+            "Zustand",
             "Firebase",
           ],
           url: "https://www.team-builder.com.ar/",
@@ -60,7 +81,7 @@ export const translations = {
         {
           title: "Origen del Sur",
           description:
-            "E-commerce especializado en la venta de mates y accesorios artesanales, enfocado en brindar una experiencia de compra fluida y estética.",
+            "E-commerce de mates y accesorios artesanales con catálogo de 50 productos publicados y una operación comercial que alcanzó más de 200 ventas.",
           technologies: [
             "React",
             "Next.js",
@@ -76,7 +97,7 @@ export const translations = {
         {
           title: "Regalito",
           description:
-            "Aplicación web para organizar intercambios digitales de amigo invisible, con autenticación de Google y OTP por email, invitaciones personalizadas y procesamiento confiable de webhooks.",
+            "Producto para organizar sorteos privados de amigo invisible, grupos y listas de deseos. Autenticación Google y OTP, invitaciones personalizadas y webhooks de Resend con validación de firma e idempotencia.",
           technologies: ["Next.js", "React", "TypeScript", "Supabase", "Resend", "Webhooks"],
           url: "https://regalitoapp.com.ar/",
           imageUrl:
@@ -86,8 +107,8 @@ export const translations = {
         {
           title: "Slotify",
           description:
-            "Plataforma SaaS para la gestión y reserva de turnos, enfocada en simplificar la agenda de profesionales y emprendedores.",
-          technologies: ["React", "Next.js", "TypeScript", "NestJS", "OAuth"],
+            "SaaS multiempresa en evolución para reservas y clases: reglas de cupos, roles, horarios recurrentes y recuperaciones, con arquitectura Next.js, NestJS y Neon.",
+          technologies: ["Next.js", "TypeScript", "NestJS", "Prisma", "Neon", "Firebase"],
           url: "https://slotify.ar",
           imageUrl:
             "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605569/portfolio/slotify_screenshot_lpvdqs.png",
@@ -107,9 +128,9 @@ export const translations = {
     },
     resume: {
       hero: {
-        eyebrow: "Desarrollador Frontend / Dublín, Irlanda · Abierto a trasladarme a España",
-        heading: "Construyendo productos digitales con sistemas frontend modernos.",
-        summary: "Soy Lucas Tello, Desarrollador Frontend con más de 5 años de experiencia creando aplicaciones web y productos digitales con React, Next.js y TypeScript. Tengo experiencia en arquitectura frontend, bibliotecas de componentes, sistemas de diseño, e-commerce, integraciones de APIs, GraphQL y testing.",
+        eyebrow: "Product Engineer / React · TypeScript · Integración de IA",
+        heading: "Construyo productos digitales, del problema a la solución.",
+        summary: "Soy Lucas Tello, desarrollador de software con más de 5 años de experiencia profesional en frontend. Construyo productos propios desde la definición del MVP y las reglas de negocio hasta su implementación, despliegue y evolución, con React, Next.js y TypeScript. Actualmente profundizo en integración y evaluación de IA.",
         cta: "Ver proyectos seleccionados",
         contact: "Contactame",
       },
@@ -117,36 +138,36 @@ export const translations = {
         label: "Actualmente",
         ariaLabel: "En este momento",
         items: [
-          " Construyendo sistemas frontend compartidos en La Nacion",
-          " Desarrollando Slotify, un SaaS multi-tenant",
-          " Integrando IA al flujo de ingenieria",
+          "Construyendo sistemas frontend compartidos en LA NACION",
+          "Desarrollando Slotify, un SaaS multiempresa",
+          "Experimentando con integración y evaluación de IA",
         ],
       },
       profile: {
         eyebrow: "Perfil",
-        statement: "Combino pensamiento de producto con oficio frontend: desde arquitectura de componentes y design systems hasta performance, SEO y los detalles que hacen que una interfaz se sienta natural.",
+        statement: "Combino pensamiento de producto y especialización frontend con integraciones, autenticación, datos y calidad. Me interesa entender el problema, definir el alcance y construir soluciones mantenibles que respondan a necesidades reales.",
       },
-      openToRemote: "Ciudadano de la UE · No requiere visa de trabajo dentro de la UE",
+      openToRemote: "Ciudadanía italiana (UE) · Sin patrocinio de visa · Disponible para trasladarme a España",
       experienceSection: {
         eyebrow: "01 / Experiencia",
-        title: "Experiencia entregando interfaces utiles y escalables.",
+        title: "Experiencia entregando interfaces útiles y escalables.",
       },
       expertise: {
         eyebrow: "02 / Especialidad",
-        title: "Los problemas de ingenieria que disfruto resolver.",
+        title: "Los problemas de ingeniería que disfruto resolver.",
         items: [
           "Arquitectura Frontend",
           "Design Systems",
-          "Ingenieria de Producto",
+          "Ingeniería de producto",
           "Performance y Core Web Vitals",
-          "SEO Tecnico",
-          "Desarrollo Aumentado con IA",
+          "SEO técnico",
+          "Integración y evaluación de IA",
         ],
       },
       ai: {
-        eyebrow: "03 / Ingenieria con IA",
-        heading: "La IA es parte de mi sistema de desarrollo, no una etiqueta.",
-        description: "Uso Specification Driven Development, OpenSpec, OpenCode y agentes especializados para hacer mas deliberados el planning, la implementacion, la documentacion y el review. El objetivo son mejores decisiones y software de mayor calidad, no atajos.",
+        eyebrow: "03 / Ingeniería con IA",
+        heading: "De desarrollar con IA a integrar IA en productos.",
+        description: "Aplico desarrollo basado en especificaciones (SDD), OpenSpec, OpenCode y agentes de IA para planificar, implementar y revisar software. En NT Pinturas desarrollo una línea experimental de inteligencia para prospección comercial, separada del CRM productivo.",
       },
       projectsSection: {
         eyebrow: "04 / Proyectos seleccionados",
@@ -155,21 +176,21 @@ export const translations = {
           label: "Proyecto principal / En desarrollo",
           title: "Slotify",
           description: "Definí el problema del producto, el alcance del MVP y los requerimientos de una plataforma SaaS multiempresa para gestionar turnos y clases. Diseñé reglas reutilizables para reservas, servicios, capacidad, roles, horarios recurrentes y recuperación de clases.",
-          details: { architecture: "Architecture", stack: "Stack", focus: "Focus", archValue: "Multi-tenant SaaS", stackValue: "React / Next.js / TypeScript", focusValue: "Reusable systems / Product UX" },
+          details: { architecture: "Arquitectura", stack: "Stack", focus: "Enfoque", archValue: "SaaS multiempresa", stackValue: "Next.js / TypeScript / NestJS / Neon / Firebase", focusValue: "Reglas de negocio / UX de producto" },
         },
         rows: [
-          { title: "Team Builder", description: "Aplicación web para gestionar equipos, jugadores, partidos, votaciones e invitaciones. Alcanzó 100 usuarios activos.", url: "https://www.team-builder.com.ar/" },
+          { title: "Team Builder", description: "Organización de partidos, votaciones, invitaciones y balance de equipos; Supabase y Zustand. Alcanzó 100 usuarios activos.", url: "https://www.team-builder.com.ar/" },
           { title: "Origen del Sur", description: "E-commerce de mates artesanales y accesorios: catálogo de 50 productos y más de 200 ventas.", url: "https://origendelsur.com.ar/" },
-          { title: "Regalito", description: "Aplicación de amigo invisible con autenticación, invitaciones personalizadas y webhooks transaccionales.", url: "https://regalitoapp.com.ar/" },
+          { title: "Regalito", description: "Sorteos privados, grupos y listas de deseos; autenticación Google y OTP, invitaciones personalizadas y webhooks de Resend.", url: "https://regalitoapp.com.ar/" },
         ],
       },
       technology: {
         eyebrow: "05 / Herramientas",
-        title: "Tecnologias elegidas para entregar productos confiables.",
+        title: "Tecnologías elegidas para entregar productos confiables.",
       },
       education: {
-        label: "Educacion",
-        degree: "Ingenieria en Informatica",
+        label: "Educación",
+        degree: "Ingeniería en Informática",
         period: "UNDAV / 2019 - Actualidad",
         foundation: "Formación complementaria",
         foundationItems: [
@@ -181,6 +202,24 @@ export const translations = {
     },
   },
   en: {
+    metadata: {
+      title: "Lucas Tello | Product Engineer",
+      description: "Product Engineer with 5+ years of professional frontend experience. Building products with React, TypeScript and experimental AI integration.",
+    },
+    cv: {
+      title: "Resumes",
+      description: "Choose the profile and language that match the opportunity.",
+      download: "Download CV",
+      product: "Product Engineer",
+      frontend: "Frontend Developer",
+      es: "Spanish",
+      en: "English",
+    },
+    experiment: {
+      title: "NT Pinturas — AI commercial prospecting",
+      status: "Experimental project",
+      description: "Structured outputs with Zod and evidence validation; provider-neutral AI Evals with 30 synthetic cases; tool calling with simulated read-only tools, execution budgets, observability and deterministic tests. Opt-in, bounded Gemini evaluation without production CRM integration.",
+    },
     nav: {
       home: "Home",
       projects: "Projects",
@@ -191,12 +230,13 @@ export const translations = {
     },
     contact: {
       title: "Contact",
-      subtitle: "Have a project in mind? Let's talk!",
+      subtitle: "Have a job opportunity or project in mind? Let's talk.",
       info: {
         title: "Contact information",
         email: "Email",
-        location: "Location",
-        locationValue: "Dublin, Ireland",
+        phone: "Phone",
+        location: "Availability",
+        locationValue: "EU citizen · Open to relocating to Spain",
         social: "Social media",
       },
       form: {
@@ -225,12 +265,14 @@ export const translations = {
         {
           title: "Team Builder",
           description:
-            "Web application designed for creating and managing football teams, optimizing match organization in an intuitive way.",
+            "Product for match organization, voting, player invitations and team balancing. Integrates Supabase and Zustand; reached 100 active users.",
           technologies: [
             "React",
             "Next.js",
             "TypeScript",
             "Tailwind CSS",
+            "Supabase",
+            "Zustand",
             "Firebase",
           ],
           url: "https://www.team-builder.com.ar/",
@@ -241,7 +283,7 @@ export const translations = {
         {
           title: "Origen del Sur",
           description:
-            "E-commerce specialized in selling mates and artisanal accessories, focused on providing a smooth and aesthetic shopping experience.",
+            "E-commerce for handcrafted mate gourds and accessories, with 50 published products and a business operation that reached more than 200 sales.",
           technologies: [
             "React",
             "Next.js",
@@ -257,7 +299,7 @@ export const translations = {
         {
           title: "Regalito",
           description:
-            "Web application for organizing online Secret Santa exchanges, with Google and email OTP authentication, personalized invitations and reliable webhook processing.",
+            "Product for private Secret Santa draws, groups and wishlists. Google and email OTP authentication, personalized invitations and Resend webhooks with signature validation and idempotency.",
           technologies: ["Next.js", "React", "TypeScript", "Supabase", "Resend", "Webhooks"],
           url: "https://regalitoapp.com.ar/",
           imageUrl:
@@ -267,8 +309,8 @@ export const translations = {
         {
           title: "Slotify",
           description:
-            "SaaS platform for appointment management and booking, focused on simplifying the schedule of professionals and entrepreneurs.",
-          technologies: ["React", "Next.js", "TypeScript", "NestJS", "OAuth"],
+            "Multi-tenant SaaS in active development for bookings and classes: capacity, roles, recurring schedules and make-up classes with Next.js, NestJS and Neon.",
+          technologies: ["Next.js", "TypeScript", "NestJS", "Prisma", "Neon", "Firebase"],
           url: "https://slotify.ar",
           imageUrl:
             "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797605569/portfolio/slotify_screenshot_lpvdqs.png",
@@ -288,9 +330,9 @@ export const translations = {
     },
     resume: {
       hero: {
-        eyebrow: "Frontend Developer / Dublin, Ireland · Open to relocating to Spain",
-        heading: "Building considered digital products with modern frontend systems.",
-        summary: "I'm Lucas Tello, a Frontend Developer with 5+ years of experience building web applications and digital products with React, Next.js and TypeScript. Experienced in frontend architecture, reusable component libraries, design systems, ecommerce, API integrations, GraphQL and frontend testing.",
+        eyebrow: "Product Engineer / React · TypeScript · AI Integration",
+        heading: "Building digital products, from problem to solution.",
+        summary: "I'm Lucas Tello, a software developer with 5+ years of professional frontend experience. I build independent products from MVP definition and business rules to implementation, deployment and iteration with React, Next.js and TypeScript. I'm currently expanding into AI integration and evaluation.",
         cta: "Explore selected work",
         contact: "Get in touch",
       },
@@ -298,16 +340,16 @@ export const translations = {
         label: "Currently",
         ariaLabel: "Current focus",
         items: [
-          " Building shared frontend systems at La Nacion",
-          " Developing Slotify, a multi-tenant SaaS",
-          " Integrating AI into the engineering workflow",
+          "Building shared frontend systems at LA NACION",
+          "Developing Slotify, a multi-tenant SaaS",
+          "Experimenting with AI integration and evaluation",
         ],
       },
       profile: {
         eyebrow: "Profile",
-        statement: "I pair product thinking with frontend craft - from component architecture and design systems to performance, SEO and the details that make an interface feel inevitable.",
+        statement: "I combine product thinking and frontend craft with integrations, authentication, data and quality. I focus on understanding the problem, defining scope and building maintainable solutions for real needs.",
       },
-      openToRemote: "EU citizen · No work visa required within the EU",
+      openToRemote: "Italian citizenship (EU) · No visa sponsorship required · Open to relocating to Spain",
       experienceSection: {
         eyebrow: "01 / Experience",
         title: "A track record of shipping useful, scalable interfaces.",
@@ -321,13 +363,13 @@ export const translations = {
           "Product Engineering",
           "Performance & Core Web Vitals",
           "Technical SEO",
-          "AI-Augmented Development",
+          "AI Integration & Evaluation",
         ],
       },
       ai: {
         eyebrow: "03 / AI Engineering",
-        heading: "AI is part of my development system, not a feature label.",
-        description: "I use Specification Driven Development, OpenSpec, OpenCode and specialized agents to make planning, implementation, documentation and review more deliberate. The goal is clearer decisions and higher-quality software, not shortcuts.",
+        heading: "From AI-assisted development to AI integration.",
+        description: "I use specification-driven development (SDD), OpenSpec, OpenCode and AI agents to plan, implement and review software. At NT Pinturas, I am developing an experimental commercial prospecting intelligence workflow, separate from the production CRM.",
       },
       projectsSection: {
         eyebrow: "04 / Selected work",
@@ -336,12 +378,12 @@ export const translations = {
           label: "Flagship project / In development",
           title: "Slotify",
           description: "Defined the product problem, MVP scope and requirements for a multi-tenant appointment and class-management platform. Designed reusable rules for bookings, services, capacity, roles, recurring schedules and class recovery.",
-          details: { architecture: "Architecture", stack: "Stack", focus: "Focus", archValue: "Multi-tenant SaaS", stackValue: "Next.js / TypeScript / Supabase", focusValue: "Reusable systems / Product UX" },
+          details: { architecture: "Architecture", stack: "Stack", focus: "Focus", archValue: "Multi-tenant SaaS", stackValue: "Next.js / TypeScript / NestJS / Neon / Firebase", focusValue: "Business rules / Product UX" },
         },
         rows: [
-          { title: "Team Builder", description: "Team and player management, match organization, voting and invitations. Reached 100 active users.", url: "https://www.team-builder.com.ar/" },
+          { title: "Team Builder", description: "Match organization, voting, invitations and team balancing; Supabase and Zustand. Reached 100 active users.", url: "https://www.team-builder.com.ar/" },
           { title: "Origen del Sur", description: "E-commerce for handcrafted mate gourds and accessories: 50 published products and over 200 sales.", url: "https://origendelsur.com.ar/" },
-          { title: "Regalito", description: "Secret Santa app with authentication, personalized invitations and transactional webhooks.", url: "https://regalitoapp.com.ar/" },
+          { title: "Regalito", description: "Private gift draws, groups and wishlists; Google and OTP authentication, personalized invitations and Resend webhooks.", url: "https://regalitoapp.com.ar/" },
         ],
       },
       technology: {
@@ -350,7 +392,7 @@ export const translations = {
       },
       education: {
         label: "Education",
-        degree: "Computer Science Engineering",
+        degree: "Computer Engineering studies",
         period: "UNDAV / 2019 - Present",
         foundation: "Additional training",
         foundationItems: [

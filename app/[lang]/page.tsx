@@ -1,5 +1,7 @@
 import { translations } from "@/lib/translations";
 import { localizedExperience, localizedTechnology } from "@/lib/resume-data";
+import { CvDownloads } from "@/components/cv-downloads/CvDownloads";
+import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/contact-details";
 import { SectionHeading } from "@/components/section-heading/SectionHeading";
 import {
   ArrowUpRight,
@@ -8,6 +10,7 @@ import {
   Linkedin,
   Mail,
   MapPin,
+  Phone,
   Sparkles,
 } from "lucide-react";
 
@@ -83,6 +86,9 @@ export default async function HomePage({ params }: PageProps) {
               <Linkedin size={16} /> linkedin.com/in/tellolucas{" "}
               <ArrowUpRight size={14} />
             </a>
+            <a href={PHONE_HREF}>
+              <Phone size={16} aria-hidden="true" /> {PHONE_DISPLAY}
+            </a>
             <span>
               <MapPin size={16} /> {t.resume.openToRemote}
             </span>
@@ -138,13 +144,21 @@ export default async function HomePage({ params }: PageProps) {
           <div>
             <h2>{t.resume.ai.heading}</h2>
             <p>{t.resume.ai.description}</p>
+            <div className="mt-6 border-t border-border pt-5">
+              <p className="eyebrow">{t.experiment.status}</p>
+              <h3 className="mt-2 text-lg font-semibold">{t.experiment.title}</h3>
+              <p className="mt-3 text-muted-foreground leading-relaxed">{t.experiment.description}</p>
+            </div>
             <div className="ai-tags">
               <span>SDD</span>
               <span>OpenSpec</span>
               <span>OpenCode</span>
               <span>AI agents</span>
               <span>Prompt engineering</span>
-              <span>v0</span>
+              <span>Structured Outputs</span>
+              <span>AI Evals</span>
+              <span>Tool Calling</span>
+              <span>Zod</span>
             </div>
           </div>
         </section>
@@ -225,6 +239,8 @@ export default async function HomePage({ params }: PageProps) {
           </div>
         </section>
 
+        <CvDownloads lang={langKey} />
+
         <section className="education-strip">
           <div>
             <p>{t.resume.education.label}</p>
@@ -240,7 +256,7 @@ export default async function HomePage({ params }: PageProps) {
               </div>
             ))}
           </div>
-          <a href={`${lang}/contact`}>
+          <a href={`/${langKey}/contact`}>
             {t.resume.cta} <ArrowUpRight size={18} />
           </a>
         </section>
