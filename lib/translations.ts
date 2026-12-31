@@ -5,13 +5,7 @@ export const translations = {
       description: "Product Engineer con más de 5 años de experiencia profesional en frontend. Construcción de productos con React, TypeScript e integración experimental de IA.",
     },
     cv: {
-      title: "Currículums",
-      description: "Elegí el perfil y el idioma que mejor se adapten a la oportunidad.",
       download: "Descargar CV",
-      product: "Product Engineer",
-      frontend: "Desarrollador Frontend",
-      es: "Español",
-      en: "Inglés",
     },
     experiment: {
       title: "NT Pinturas — Prospección comercial con IA",
@@ -207,13 +201,7 @@ export const translations = {
       description: "Product Engineer with 5+ years of professional frontend experience. Building products with React, TypeScript and experimental AI integration.",
     },
     cv: {
-      title: "Resumes",
-      description: "Choose the profile and language that match the opportunity.",
       download: "Download CV",
-      product: "Product Engineer",
-      frontend: "Frontend Developer",
-      es: "Spanish",
-      en: "English",
     },
     experiment: {
       title: "NT Pinturas — AI commercial prospecting",

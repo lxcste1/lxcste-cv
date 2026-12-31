@@ -3,10 +3,13 @@ import { Suspense } from "react";
 import { Download, Github, Linkedin } from "lucide-react";
 import { LanguageSwitcher } from "@/components/language-switcher/LanguageSwitcher";
 import { MobileMenu } from "@/components/mobile-menu/MobileMenu";
+import { getCvDownload } from "@/lib/cv-downloads";
+import { translations } from "@/lib/translations";
+import type { Language } from "@/types/language";
 
 interface HeaderProps {
   nav: { home: string; projects: string; contact: string };
-  lang: string;
+  lang: Language;
 }
 
 export function Header({ nav, lang }: Readonly<HeaderProps>) {
@@ -62,12 +65,13 @@ export function Header({ nav, lang }: Readonly<HeaderProps>) {
               <Linkedin className="h-5 w-5" />
             </a>
             <a
-              href={`/${lang}#cv`}
+              href={getCvDownload(lang)}
+              download
               className="inline-flex items-center gap-1 text-muted-foreground hover:text-foreground transition-colors"
-              aria-label={lang === "es" ? "Ver currículums" : "View resumes"}
+              aria-label={translations[lang].cv.download}
             >
               CV
-              <Download className="h-4 w-4" />
+              <Download className="h-4 w-4" aria-hidden="true" />
             </a>
 
             <div className="ml-4">

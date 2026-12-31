@@ -1,6 +1,5 @@
 import { translations } from "@/lib/translations";
 import { localizedExperience, localizedTechnology } from "@/lib/resume-data";
-import { CvDownloads } from "@/components/cv-downloads/CvDownloads";
 import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/contact-details";
 import { SectionHeading } from "@/components/section-heading/SectionHeading";
 import {
@@ -238,8 +237,6 @@ export default async function HomePage({ params }: PageProps) {
             ))}
           </div>
         </section>
-
-        <CvDownloads lang={langKey} />
 
         <section className="education-strip">
           <div>

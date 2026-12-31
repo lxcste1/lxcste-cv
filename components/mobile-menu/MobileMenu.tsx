@@ -2,6 +2,9 @@
 
 import Link from "next/link";
 import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/contact-details";
+import { getCvDownload } from "@/lib/cv-downloads";
+import { translations } from "@/lib/translations";
+import type { Language } from "@/types/language";
 import { Download, Github, Linkedin, Mail, Menu, Phone } from "lucide-react";
 import {
   Drawer,
@@ -15,7 +18,7 @@ import {
 
 interface MobileMenuProps {
   nav: { home: string; projects: string; contact: string };
-  lang: string;
+  lang: Language;
 }
 
 const EMAIL = "lucastello97@gmail.com";
@@ -37,7 +40,7 @@ export function MobileMenu({ nav, lang }: MobileMenuProps) {
   ];
 
   const socialLabel = lang === "es" ? "Redes" : "Social";
-  const cvLabel = lang === "es" ? "Ver currículums" : "View resumes";
+  const cvLabel = translations[lang].cv.download;
 
   return (
     <Drawer direction="right">
@@ -78,10 +81,11 @@ export function MobileMenu({ nav, lang }: MobileMenuProps) {
 
           <DrawerClose asChild>
             <a
-              href={`/${lang}#cv`}
+              href={getCvDownload(lang)}
+              download
               className="flex items-center gap-3 text-muted-foreground hover:text-foreground transition-colors"
             >
-              <Download className="h-5 w-5" />
+              <Download className="h-5 w-5" aria-hidden="true" />
               {cvLabel}
             </a>
           </DrawerClose>
