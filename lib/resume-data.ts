@@ -58,10 +58,10 @@ const technologyCategories: [string, ...string[]][] = [
   ["Frontend", "React", "Next.js", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS"],
   ["Architecture & UI", "Frontend Architecture", "Design Systems", "Component Libraries", "Storybook", "shadcn/ui", "Radix UI"],
   ["State & data", "Redux Toolkit", "Zustand", "React Query", "GraphQL", "REST APIs"],
-  ["Testing & quality", "React Testing Library", "Jest", "Playwright", "Web Accessibility", "Core Web Vitals", "Web Performance"],
-  ["Backend & databases", "Supabase", "PostgreSQL", "Firebase", "Prisma", "OAuth"],
+  ["Testing & quality", "React Testing Library", "Jest", "Playwright (AI-assisted)", "Web Accessibility", "Core Web Vitals", "Web Performance"],
+  ["Backend & databases", "NestJS", "Supabase", "PostgreSQL", "Firebase", "Prisma", "OAuth"],
   ["DevOps & CI/CD", "Docker", "GitHub Actions", "Azure DevOps", "Azure Pipelines"],
-  ["AI-assisted development", "AI Agents", "Specification Driven Development (SDD)", "OpenSpec", "OpenCode", "Prompt Engineering", "Google GenAI"],
+  ["AI-assisted development", "AI Agents", "Specification Driven Development (SDD)", "OpenSpec", "OpenCode", "Prompt Engineering", "Google GenAI", "Zod", "Structured Outputs", "AI Evals", "Tool Calling"],
   ["E-commerce & integrations", "VTEX IO", "VTEX Legacy", "Styled Components", "Resend", "Webhooks"],
 ];
 
@@ -71,10 +71,10 @@ export const localizedTechnology: Record<"es" | "en", [string, ...string[]][]> =
     ["Frontend", "React", "Next.js", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS"],
     ["Arquitectura e interfaz", "Arquitectura frontend", "Sistemas de diseño", "Bibliotecas de componentes", "Storybook", "shadcn/ui", "Radix UI"],
     ["Estado y datos", "Redux Toolkit", "Zustand", "React Query", "GraphQL", "APIs REST"],
-    ["Testing y calidad", "React Testing Library", "Jest", "Playwright", "Accesibilidad web", "Core Web Vitals", "Rendimiento web"],
-    ["Backend y bases de datos", "Supabase", "PostgreSQL", "Firebase", "Prisma", "OAuth"],
+    ["Testing y calidad", "React Testing Library", "Jest", "Playwright (asistido por IA)", "Accesibilidad web", "Core Web Vitals", "Rendimiento web"],
+    ["Backend y bases de datos", "NestJS", "Supabase", "PostgreSQL", "Firebase", "Prisma", "OAuth"],
     ["DevOps y CI/CD", "Docker", "GitHub Actions", "Azure DevOps", "Azure Pipelines"],
-    ["Desarrollo asistido por IA", "Agentes de IA", "SDD", "OpenSpec", "OpenCode", "Ingeniería de prompts", "Google GenAI"],
+    ["Desarrollo asistido por IA", "Agentes de IA", "SDD", "OpenSpec", "OpenCode", "Ingeniería de prompts", "Google GenAI", "Zod", "Structured Outputs", "AI Evals", "Tool Calling"],
     ["E-commerce e integraciones", "VTEX IO", "VTEX Legacy", "Styled Components", "Resend", "Webhooks"],
   ],
 };

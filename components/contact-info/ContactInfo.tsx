@@ -1,8 +1,11 @@
-import { Mail, MapPin, Github, Linkedin } from "lucide-react";
+import { Mail, MapPin, Github, Linkedin, Phone } from "lucide-react";
+
+import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/contact-details";
 
 interface ContactInfoLabels {
   title: string;
   email: string;
+  phone: string;
   location: string;
   locationValue: string;
   social: string;
@@ -19,6 +22,12 @@ export function ContactInfo({ labels }: Readonly<ContactInfoProps>) {
       label: labels.email,
       value: "lucastello97@gmail.com",
       href: "mailto:lucastello97@gmail.com",
+    },
+    {
+      icon: Phone,
+      label: labels.phone,
+      value: PHONE_DISPLAY,
+      href: PHONE_HREF,
     },
     {
       icon: MapPin,

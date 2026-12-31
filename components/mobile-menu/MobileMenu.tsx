@@ -1,7 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { Download, Github, Linkedin, Mail, Menu } from "lucide-react";
+import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/contact-details";
+import { getCvDownload } from "@/lib/cv-downloads";
+import { translations } from "@/lib/translations";
+import type { Language } from "@/types/language";
+import { Download, Github, Linkedin, Mail, Menu, Phone } from "lucide-react";
 import {
   Drawer,
   DrawerClose,
@@ -14,7 +18,7 @@ import {
 
 interface MobileMenuProps {
   nav: { home: string; projects: string; contact: string };
-  lang: string;
+  lang: Language;
 }
 
 const EMAIL = "lucastello97@gmail.com";
@@ -36,11 +40,7 @@ export function MobileMenu({ nav, lang }: MobileMenuProps) {
   ];
 
   const socialLabel = lang === "es" ? "Redes" : "Social";
-  const cvLabel = lang === "es" ? "Descargar CV" : "Download CV";
-  const cvHref =
-    lang === "es"
-      ? "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797603502/portfolio/cv/Lucas_Tello_CV_ES_ihvesp.pdf"
-      : "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797603501/portfolio/cv/Lucas_Tello_CV_EN_w43a3p.pdf";
+  const cvLabel = translations[lang].cv.download;
 
   return (
     <Drawer direction="right">
@@ -57,10 +57,13 @@ export function MobileMenu({ nav, lang }: MobileMenuProps) {
               {EMAIL}
             </a>
           </DrawerTitle>
-          <DrawerDescription>{lang === "es" ? "Dublín, Irlanda" : "Dublin, Ireland"}</DrawerDescription>
+          <DrawerDescription>{lang === "es" ? "Ciudadano de la UE · Disponible para trasladarme a España" : "EU citizen · Open to relocating to Spain"}</DrawerDescription>
+          <a href={PHONE_HREF} className="flex items-center gap-2 min-h-11 text-sm">
+            <Phone className="h-4 w-4" aria-hidden="true" /> {PHONE_DISPLAY}
+          </a>
         </DrawerHeader>
 
-        <nav className="flex flex-col gap-6 px-6 pb-8">
+        <nav className="flex flex-col gap-6 px-6 pb-8 overflow-y-auto">
           <div className="flex flex-col gap-5">
             {links.map(({ href, label }) => (
               <DrawerClose key={href} asChild>
@@ -78,12 +81,11 @@ export function MobileMenu({ nav, lang }: MobileMenuProps) {
 
           <DrawerClose asChild>
             <a
-              href={cvHref}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={getCvDownload(lang)}
+              download
               className="flex items-center gap-3 text-muted-foreground hover:text-foreground transition-colors"
             >
-              <Download className="h-5 w-5" />
+              <Download className="h-5 w-5" aria-hidden="true" />
               {cvLabel}
             </a>
           </DrawerClose>

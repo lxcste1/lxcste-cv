@@ -3,18 +3,16 @@ import { Suspense } from "react";
 import { Download, Github, Linkedin } from "lucide-react";
 import { LanguageSwitcher } from "@/components/language-switcher/LanguageSwitcher";
 import { MobileMenu } from "@/components/mobile-menu/MobileMenu";
+import { getCvDownload } from "@/lib/cv-downloads";
+import { translations } from "@/lib/translations";
+import type { Language } from "@/types/language";
 
 interface HeaderProps {
   nav: { home: string; projects: string; contact: string };
-  lang: string;
+  lang: Language;
 }
 
 export function Header({ nav, lang }: Readonly<HeaderProps>) {
-  const cvHref =
-    lang === "es"
-      ? "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797603502/portfolio/cv/Lucas_Tello_CV_ES_ihvesp.pdf"
-      : "https://res.cloudinary.com/dznm0lzwj/image/upload/v1797603501/portfolio/cv/Lucas_Tello_CV_EN_w43a3p.pdf";
-
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <div className="max-w-6xl mx-auto px-6 py-4">
@@ -67,14 +65,13 @@ export function Header({ nav, lang }: Readonly<HeaderProps>) {
               <Linkedin className="h-5 w-5" />
             </a>
             <a
-              href={cvHref}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={getCvDownload(lang)}
+              download
               className="inline-flex items-center gap-1 text-muted-foreground hover:text-foreground transition-colors"
-              aria-label={lang === "es" ? "Descargar CV" : "Download CV"}
+              aria-label={translations[lang].cv.download}
             >
               CV
-              <Download className="h-4 w-4" />
+              <Download className="h-4 w-4" aria-hidden="true" />
             </a>
 
             <div className="ml-4">

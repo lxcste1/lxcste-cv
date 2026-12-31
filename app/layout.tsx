@@ -7,10 +7,11 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "Lucas Tello | Frontend Engineer",
+  title: "Lucas Tello | Product Engineer",
   description:
-    "Frontend Engineer building scalable product experiences with React, Next.js, TypeScript and AI-augmented development workflows.",
+    "Product Engineer with professional frontend experience, building digital products with React, TypeScript and experimental AI integration.",
   keywords: [
+    "Product Engineer",
     "Frontend Engineer",
     "React",
     "Next.js",
@@ -30,9 +31,9 @@ export const metadata: Metadata = {
   },
   manifest: "/site.webmanifest",
   openGraph: {
-    title: "Lucas Tello | Frontend Engineer",
+    title: "Lucas Tello | Product Engineer",
     description:
-      "Building considered digital products with modern frontend systems.",
+      "Building digital products with React, TypeScript and AI integration.",
     type: "website",
   },
 };
